@@ -11,10 +11,10 @@
       * GetDeltaTime
       * GetTotalTime
    *  ITimerSystem - 註冊計時器 Timer
-      * GetElapsedTime(string id);
-      * GetRemainingTime(string id);
-      * IsTimerExist(string id);
-      * RegisterOnceCallBack(string id , float time , Action callback);
-      * UnRegisterOnceCallBack(string id);
+      * GetElapsedTime(string id) 取得計時器經過時間
+      * GetRemainingTime(string id) 取得計時器剩餘時間
+      * IsTimerExist(string id) 查詢計時器是否存在
+      * RegisterOnceCallBack(string id , float time , Action callback) 註冊一個計時器 , id 可自行給
+      * UnRegisterOnceCallBack(string id) 解除註冊計時器，給予註冊的id
    *  Usecase 
       * IRepository<T> - Generic repository 通用儲存庫

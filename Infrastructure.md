@@ -4,7 +4,7 @@
    *  DomainEventHandler - 所有EventHandler要繼承它
 2. Interface - 通用介面
    *  IDomainEventBus - EventBus 
-      * Post DomainEvent 直接發出一個是建
+      * Post DomainEvent 直接發出一個事件
       * Register DomainEvent 註冊一個領域事件，推薦使用DomainEventHandler去註冊
    *  IEntity<T> - A Entity with id
    *  ITimeProvider - 取得時間相關數值
